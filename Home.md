@@ -35,14 +35,14 @@ They can specify the time they want, whether the music is from their own library
 ### Technical
 
 #### Screens
-*Login
-*Make a playlist
-*Previously made playlists
+* Login
+* Make a playlist
+* Previously made playlists
 
 #### External services
-*Facebook Login?/Spotify login for premium
-*MediaPlayer
-*Spotify SDK/ others?
+* Facebook Login?/Spotify login for premium
+* MediaPlayer
+* Spotify SDK/ others?
 
 #### Views, View Controllers, and other Classes
 * Views
