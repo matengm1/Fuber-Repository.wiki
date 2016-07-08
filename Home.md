@@ -20,10 +20,10 @@
 ### App Design
 
 #### Objective
-Create a playlist from existing music based on desired length and genre.
+Create Uber but also include tipping like in Lyft and reduce the amount of money taken from drivers.
 
 #### Audience
-People who do timed activities and listen to music.
+People who want more money.  People with cars.  People who go places.  People who play Pokemon Go.
 
 #### Experience
 They can specify the time they want, whether the music is from their own library or a music database, and possibly the genre.  Premium features will include no ads, and connectivity to services like Spotify. 
