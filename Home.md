@@ -20,13 +20,13 @@
 ### App Design
 
 #### Objective
-Create Uber but also include tipping like in Lyft and reduce the amount of money taken from drivers.
+Create an app targeting existing small groups that allows people to easily coordinate meetings and hangouts.
 
 #### Audience
-People who want more money.  People with cars.  People who go places.  People who play Pokemon Go.
+Friend groups who go out, parents picking up children, people who meet each other in general.
 
 #### Experience
-They can specify the time they want, whether the music is from their own library or a music database, and possibly the genre.  Premium features will include no ads, and connectivity to services like Spotify. 
+Users can create small temporary groups based on friends and add people as coordinators or regulars.  These groups can function as group chats, but also include a live map that displays everyone's locations.
 
 [Back to top ^](#)
 
@@ -35,50 +35,73 @@ They can specify the time they want, whether the music is from their own library
 ### Technical
 
 #### Screens
-* Login
-* Make a playlist
-* Previously made playlists
+* Login using Facebook
+* Create a group/Join a group
+* Group chat where everyone can post
+* Map displaying everyone in the group chat's location
 
 #### External services
-* Facebook Login?/Spotify login for premium
-* MediaPlayer
-* Spotify SDK/ others?
+* Facebook Login
+* Mapkit or Waze
+* Firebase
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * Facebook login screen
+  * Optional tutorial slide screen
+  * Select chat screen
+  * Add chat screen
+  * Join chat screen
+  * Group chat screen
+  * Map screen
+  * Chat options screen
 * View Controllers
-  * [list all view controllers you will need]
+  * Login
+  * Tutorial
+  * Current chats
+  * Add a chat
+  * Join a chat
+  * Map
+  * Chat options
 * Other Classes
-  * [list any other classes you will need]
+  *
 
 #### Data models
-* [list all Parse data models your app will need]
+* Users
+* Chats
+
 
 [Back to top ^](#)
 
 ---
 
 ### MVP Milestones
-[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+* A group chat join/create function
+* A map displaying location
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+* Create a rough design of the app
+* Implement a simple Facebook login
+* Get a map system working
+* Get a chat system working
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Finish group chat
+* Finish map that displays location 
+* Finish the Facebook login
 
 #### Week 3
-* [goals for the week]
+* Customize the GUI
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+* Implement the stretch goals
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Polish the key functions
+* Bug fixes
 
 #### Week 6
 _submitting to the App Store_
