@@ -20,13 +20,13 @@
 ### App Design
 
 #### Objective
-Create an app targeting existing small groups that allows people to easily coordinate meetings and hangouts.
+Provide parents and children with an easy to use app for pickup.
 
 #### Audience
-Friend groups who go out, parents picking up children, people who meet each other in general.
+Parents and children who need to coordinate pickups.
 
 #### Experience
-Users can create small temporary groups based on friends and add people as coordinators or regulars.  These groups can function as group chats, but also include a live map that displays everyone's locations.
+Parents can create groups based on who picks up a child.  These groups include a live map that displays everyone's locations.  Groups are invite only.
 
 [Back to top ^](#)
 
@@ -36,9 +36,9 @@ Users can create small temporary groups based on friends and add people as coord
 
 #### Screens
 * Login using Facebook
-* Create a group/Join a group
-* Group chat where everyone can post
-* Map displaying everyone in the group chat's location
+* Create a group
+* List of things parents/child has to do
+* Map displaying everyone in group's location
 
 #### External services
 * Facebook Login
@@ -49,20 +49,21 @@ Users can create small temporary groups based on friends and add people as coord
 * Views
   * Facebook login screen
   * Optional tutorial slide screen
-  * Select chat screen
-  * Add chat screen
-  * Join chat screen
+  * Select group screen
+  * Add group screen
+  * Invitation screen
   * Group chat screen
   * Map screen
   * Chat options screen
 * View Controllers
   * Login
   * Tutorial
-  * Current chats
-  * Add a chat
-  * Join a chat
+  * Current group
+  * Add a group
+  * To do chat
+  * Invites
   * Map
-  * Chat options
+  * Group options
 * Other Classes
   *
 
@@ -76,7 +77,7 @@ Users can create small temporary groups based on friends and add people as coord
 ---
 
 ### MVP Milestones
-* A group chat join/create function
+* A group chat create/invite function
 * A map displaying location
 
 #### Week 1
@@ -84,7 +85,7 @@ _planing your app_
 * Create a rough design of the app
 * Implement a simple Facebook login
 * Get a map system working
-* Get a chat system working
+* Get a chat/list system working
 
 #### Week 2
 _finishing a usable build_
