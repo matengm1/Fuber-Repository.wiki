@@ -105,6 +105,6 @@ _starting the polish_
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Even more polish
 
 [Back to top ^](#)
